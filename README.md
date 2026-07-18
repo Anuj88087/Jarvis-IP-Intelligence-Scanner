@@ -35,7 +35,7 @@ A high-performance, multi-threaded network diagnostic and OSINT automation tool 
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/YOUR_USERNAME/Jarvis-IP-Intelligence-Scanner.git](https://github.com/YOUR_USERNAME/Jarvis-IP-Intelligence-Scanner.git)
+git clone [https://github.com/Anuj88087/Jarvis-IP-Intelligence-Scanner.git](https://github.com/Anuj88087/Jarvis-IP-Intelligence-Scanner.git)
 cd Jarvis-IP-Intelligence-Scanner
 
 2. Install Python Dependencies
